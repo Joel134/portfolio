@@ -2,6 +2,8 @@
 
 A minimal, single-page portfolio built with **Next.js 16**, **Tailwind CSS**, and **TypeScript**.
 
+**Live:** https://github.com/Joel134/portfolio
+
 ## Features
 
 ✨ **Light/Dark Mode Toggle** — Smooth theme switching with system preference detection  
